@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Q - Queue Management</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+    <header>
+        <h1>SMART Q</h1>
+        <p>Smart Queue Management System</p>
+    </header>
+
+    <nav>
+        <button onclick="showStudent()">Student</button>
+        <button onclick="showAdmin()">Admin</button>
+    </nav>
+
+    <!-- STUDENT SECTION -->
+    <section id="studentSection">
+        <h2>Student Dashboard</h2>
+
+        <div class="card">
+            <h3>Join Queue</h3>
+
+            <input type="text" id="studentName"
+                   placeholder="Enter your name">
+
+            <button onclick="joinQueue()">Join Queue</button>
+        </div>
+
+        <div class="card">
+            <h3>My Queue Status</h3>
+            <p>Token: <span id="myToken">-</span></p>
+            <p>Position: <span id="myPosition">-</span></p>
+            <p>People Ahead: <span id="peopleAhead">-</span></p>
+            <p>Estimated Wait: <span id="myWait">-</span></p>
+            <p>Status: <span id="myStatus">Not Joined</span></p>
+        </div>
+
+        <div class="card">
+            <h3>Current Queue</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Token</th>
+                        <th>Name</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="studentQueue"></tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- ADMIN SECTION -->
+    <section id="adminSection" style="display:none">
+        <h2>Admin Dashboard</h2>
+
+        <div class="card">
+            <h3>Queue Statistics</h3>
+            <p>Currently Serving: <span id="currentServing">-</span></p>
+            <p>Total Waiting: <span id="totalWaiting">0</span></p>
+            <p>Total Served: <span id="totalServed">0</span></p>
+
+            <button onclick="callNext()">Call Next</button>
+            <button onclick="markServed()">Mark Served</button>
+        </div>
+
+        <div class="card">
+            <h3>Manage Queue</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Token</th>
+                        <th>Name</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="adminQueue"></tbody>
+            </table>
+        </div>
+    </section>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,269 @@
+
+/* ==============================
+   SMART Q - MODERN UI DESIGN
+================================ */
+
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f4f5fb;
+    color: #20243a;
+    line-height: 1.6;
+}
+
+/* MAIN APP */
+.app {
+    max-width: 1150px;
+    margin: auto;
+    padding: 30px 22px;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(120deg, #211b50, #6558d3, #8879ed);
+    color: white;
+    text-align: center;
+    padding: 38px 25px;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(75, 60, 170, 0.2);
+}
+
+header h1 {
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+/* NAVIGATION */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 28px 0;
+    flex-wrap: wrap;
+}
+
+/* BUTTONS */
+button {
+    background: linear-gradient(120deg, #6558d3, #8173e8);
+    color: white;
+    border: none;
+    padding: 12px 23px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 14px;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 10px rgba(101, 88, 211, 0.15);
+}
+
+button:hover {
+    background: linear-gradient(120deg, #493eb0, #6558d3);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(101, 88, 211, 0.25);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+/* SECTION HEADINGS */
+section h2 {
+    font-size: 25px;
+    margin-bottom: 22px;
+    color: #29245d;
+}
+
+/* CARDS */
+.card {
+    background: white;
+    padding: 25px;
+    margin-bottom: 23px;
+    border-radius: 15px;
+    border: 1px solid #ecebfa;
+    box-shadow: 0 5px 20px rgba(30, 30, 70, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+    box-shadow: 0 9px 25px rgba(30, 30, 70, 0.09);
+}
+
+.card h3 {
+    margin-bottom: 18px;
+    color: #5548bc;
+    font-size: 19px;
+}
+
+/* INPUT FIELD */
+input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border: 1px solid #dcdced;
+    border-radius: 9px;
+    outline: none;
+    font-size: 15px;
+    transition: border 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+    border-color: #6558d3;
+    box-shadow: 0 0 0 3px rgba(101, 88, 211, 0.12);
+}
+
+/* CARD TEXT */
+.card p {
+    margin: 13px 0;
+    color: #4b5068;
+    font-size: 15px;
+}
+
+/* TABLE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eeeef5;
+}
+
+th {
+    background: #f1efff;
+    color: #5548bc;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+td {
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background: #f9f8ff;
+}
+
+/* STATUS */
+.status {
+    font-weight: bold;
+}
+
+.WAITING {
+    color: #c18420;
+}
+
+.CALLED {
+    color: #6558d3;
+}
+
+.SERVED {
+    color: #269b72;
+}
+
+.CANCELLED {
+    color: #c45e62;
+}
+
+/* ACTION BUTTON */
+.action-button {
+    padding: 8px 13px;
+    margin: 3px;
+    font-size: 12px;
+    border-radius: 7px;
+}
+
+/* ACCESSIBILITY */
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid rgba(101, 88, 211, 0.35);
+    outline-offset: 2px;
+}
+
+/* TABLET */
+@media (max-width: 768px) {
+    .app {
+        padding: 20px 15px;
+    }
+
+    header {
+        padding: 30px 18px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    .card {
+        padding: 19px;
+    }
+
+    th, td {
+        padding: 11px;
+    }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+    .app {
+        padding: 12px;
+    }
+
+    header {
+        padding: 25px 15px;
+        border-radius: 13px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 9px;
+        margin: 20px 0;
+    }
+
+    nav button {
+        padding: 10px 13px;
+        font-size: 12px;
+    }
+
+    section h2 {
+        font-size: 21px;
+    }
+
+    .card {
+        padding: 16px;
+        border-radius: 12px;
+        overflow-x: auto;
+    }
+
+    th, td {
+        padding: 9px;
+        font-size: 12px;
+    }
+
+    button {
+        padding: 10px 14px;
+    }
+
+    .action-button {
+        padding: 7px 9px;
+        font-size: 11px;
+    }
+}
